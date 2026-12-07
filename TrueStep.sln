@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{A1B2C3D4-1111-4111-8111-000000000001}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{A1B2C3D4-2222-4222-8222-000000000002}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A1B2C3D4-3333-4333-8333-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Math", "src\TrueStep.Math\TrueStep.Math.csproj", "{38758FCF-1661-4045-B158-70C20D637EF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Lockstep", "src\TrueStep.Lockstep\TrueStep.Lockstep.csproj", "{49869AD0-2772-4156-B269-81D31E748F09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Nav", "src\TrueStep.Nav\TrueStep.Nav.csproj", "{5A97ABE1-3883-4267-B37A-92E42F85901A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Probe", "tools\TrueStep.Probe\TrueStep.Probe.csproj", "{6BA8BCF2-4994-4378-B48B-A3F53096A12B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Samples.HybridHorde", "samples\TrueStep.Samples.HybridHorde\TrueStep.Samples.HybridHorde.csproj", "{7CB9CD03-5AA5-4489-B59C-B40641A7B23C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrueStep.Tests", "tests\TrueStep.Tests\TrueStep.Tests.csproj", "{8DCADE14-6BB6-459A-B6AD-C51752B8C34D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38758FCF-1661-4045-B158-70C20D637EF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38758FCF-1661-4045-B158-70C20D637EF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38758FCF-1661-4045-B158-70C20D637EF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38758FCF-1661-4045-B158-70C20D637EF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49869AD0-2772-4156-B269-81D31E748F09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49869AD0-2772-4156-B269-81D31E748F09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49869AD0-2772-4156-B269-81D31E748F09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49869AD0-2772-4156-B269-81D31E748F09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A97ABE1-3883-4267-B37A-92E42F85901A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A97ABE1-3883-4267-B37A-92E42F85901A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A97ABE1-3883-4267-B37A-92E42F85901A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A97ABE1-3883-4267-B37A-92E42F85901A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BA8BCF2-4994-4378-B48B-A3F53096A12B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BA8BCF2-4994-4378-B48B-A3F53096A12B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BA8BCF2-4994-4378-B48B-A3F53096A12B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BA8BCF2-4994-4378-B48B-A3F53096A12B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CB9CD03-5AA5-4489-B59C-B40641A7B23C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CB9CD03-5AA5-4489-B59C-B40641A7B23C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CB9CD03-5AA5-4489-B59C-B40641A7B23C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CB9CD03-5AA5-4489-B59C-B40641A7B23C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DCADE14-6BB6-459A-B6AD-C51752B8C34D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DCADE14-6BB6-459A-B6AD-C51752B8C34D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DCADE14-6BB6-459A-B6AD-C51752B8C34D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DCADE14-6BB6-459A-B6AD-C51752B8C34D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{38758FCF-1661-4045-B158-70C20D637EF8} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{49869AD0-2772-4156-B269-81D31E748F09} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{5A97ABE1-3883-4267-B37A-92E42F85901A} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{6BA8BCF2-4994-4378-B48B-A3F53096A12B} = {A1B2C3D4-1111-4111-8111-000000000001}
+		{7CB9CD03-5AA5-4489-B59C-B40641A7B23C} = {A1B2C3D4-2222-4222-8222-000000000002}
+		{8DCADE14-6BB6-459A-B6AD-C51752B8C34D} = {A1B2C3D4-3333-4333-8333-000000000003}
+	EndGlobalSection
+EndGlobal

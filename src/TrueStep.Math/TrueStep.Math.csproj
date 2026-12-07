@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>TrueStep.Math</PackageId>
+    <Description>Cross-platform bit-exact IEEE-754 floating-point math (FreeBSD msun/fdlibm port), deterministic RNG, state hashing, 2D vectors, and IL determinism purity verification for .NET simulations.</Description>
+    <PackageTags>determinism;math;fdlibm;lockstep;gamedev;simulation</PackageTags>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+</Project>

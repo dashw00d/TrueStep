@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>TrueStep.Nav</PackageId>
+    <Description>Deterministic 2D clearance-field navigation (arbitrary unit radius passability, dynamic obstacle stamping, Lazy Theta* + exact distance-field string pulling, hopeless-search early exit, and multi-target flow fields).</Description>
+    <PackageTags>pathfinding;navmesh;clearance-field;flow-field;determinism;gamedev</PackageTags>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TrueStep.Math\TrueStep.Math.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,23 @@
+# .NET build artifacts
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+*.nupkg
+*.snupkg
+*.user
+*.suo
+*.cache
+
+# IDEs & OS
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local probe/desync outputs
+.work/
+det/
+*.tsdump
